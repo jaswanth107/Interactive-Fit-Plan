@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "FitAI Planner"
+description = "A premium personal fitness and nutrition planner that turns a short assessment into an interactive daily dashboard with meal logging, workout guidance, hydration, streaks, and progress tracking."
+version = "1.0.0"
+id = "artifacts/fitai-planner"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 20179
+
+[services.development]
+run = "pnpm --filter @workspace/fitai-planner run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/fitai-planner", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/fitai-planner/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "20179"
+BASE_PATH = "/"

@@ -1,0 +1,178 @@
+import { Food, Workout, ProgressPoint } from '../types';
+
+export const mockFoods: Food[] = [
+  {
+    id: 'f1',
+    name: 'Avocado Toast with Poached Egg',
+    category: 'Breakfast',
+    calories: 320,
+    protein: 14,
+    carbs: 28,
+    fat: 18,
+    fiber: 8,
+    serving: '2 slices',
+    prepTime: 10,
+    vegetarian: true,
+    tags: ['High Protein', 'Healthy Fats', 'Quick'],
+    image: 'https://images.unsplash.com/photo-1603048297172-c92544798d5e?auto=format&fit=crop&q=80&w=600'
+  },
+  {
+    id: 'f2',
+    name: 'Grilled Chicken Salad bowl',
+    category: 'Lunch',
+    calories: 450,
+    protein: 45,
+    carbs: 12,
+    fat: 22,
+    fiber: 5,
+    serving: '1 bowl',
+    prepTime: 15,
+    vegetarian: false,
+    tags: ['High Protein', 'Low Carb', 'Keto'],
+    image: 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&q=80&w=600'
+  },
+  {
+    id: 'f3',
+    name: 'Quinoa & Black Bean Bowl',
+    category: 'Lunch',
+    calories: 410,
+    protein: 18,
+    carbs: 65,
+    fat: 10,
+    fiber: 14,
+    serving: '1 bowl',
+    prepTime: 20,
+    vegetarian: true,
+    tags: ['Vegan', 'High Fiber', 'Complex Carbs'],
+    image: 'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&q=80&w=600'
+  },
+  {
+    id: 'f4',
+    name: 'Salmon with Asparagus',
+    category: 'Dinner',
+    calories: 520,
+    protein: 42,
+    carbs: 8,
+    fat: 34,
+    fiber: 4,
+    serving: '1 plate',
+    prepTime: 25,
+    vegetarian: false,
+    tags: ['High Protein', 'Omega 3', 'Low Carb'],
+    image: 'https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&q=80&w=600'
+  },
+  {
+    id: 'f5',
+    name: 'Greek Yogurt & Berries',
+    category: 'Snack',
+    calories: 180,
+    protein: 15,
+    carbs: 22,
+    fat: 4,
+    fiber: 3,
+    serving: '1 cup',
+    prepTime: 5,
+    vegetarian: true,
+    tags: ['High Protein', 'Quick', 'Sweet'],
+    image: 'https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&q=80&w=600'
+  },
+  {
+    id: 'f6',
+    name: 'Paneer Tikka Masala',
+    category: 'Dinner',
+    calories: 550,
+    protein: 22,
+    carbs: 18,
+    fat: 45,
+    fiber: 4,
+    serving: '1 bowl',
+    prepTime: 35,
+    vegetarian: true,
+    tags: ['Keto', 'High Fat', 'Indian'],
+    image: 'https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&q=80&w=600'
+  },
+  {
+    id: 'f7',
+    name: 'Protein Oatmeal',
+    category: 'Breakfast',
+    calories: 340,
+    protein: 24,
+    carbs: 45,
+    fat: 6,
+    fiber: 6,
+    serving: '1 bowl',
+    prepTime: 10,
+    vegetarian: true,
+    tags: ['High Protein', 'Complex Carbs'],
+    image: 'https://images.unsplash.com/photo-1517673132405-a56a62b18caf?auto=format&fit=crop&q=80&w=600'
+  }
+];
+
+export const mockWorkouts: Workout[] = [
+  {
+    id: 'w1',
+    title: 'HIIT Full Body Blast',
+    muscleGroup: 'Full Body',
+    equipment: 'None',
+    sets: 4,
+    reps: 12,
+    rest: 30,
+    calories: 350,
+    difficulty: 'Intermediate',
+    location: 'Home',
+    completed: false,
+    image: 'https://images.unsplash.com/photo-1601422407692-ec4eeec1d9b3?auto=format&fit=crop&q=80&w=600'
+  },
+  {
+    id: 'w2',
+    title: 'Upper Body Power',
+    muscleGroup: 'Chest & Back',
+    equipment: 'Dumbbells',
+    sets: 3,
+    reps: 10,
+    rest: 60,
+    calories: 280,
+    difficulty: 'Intermediate',
+    location: 'Gym',
+    completed: false,
+    image: 'https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&q=80&w=600'
+  },
+  {
+    id: 'w3',
+    title: 'Core Crusher',
+    muscleGroup: 'Abs',
+    equipment: 'Mat',
+    sets: 3,
+    reps: 20,
+    rest: 20,
+    calories: 150,
+    difficulty: 'Beginner',
+    location: 'Home',
+    completed: false,
+    image: 'https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&q=80&w=600'
+  },
+  {
+    id: 'w4',
+    title: 'Leg Day Essentials',
+    muscleGroup: 'Legs',
+    equipment: 'Barbell',
+    sets: 4,
+    reps: 8,
+    rest: 90,
+    calories: 400,
+    difficulty: 'Advanced',
+    location: 'Gym',
+    completed: false,
+    image: 'https://images.unsplash.com/photo-1434682881908-b43d0467b798?auto=format&fit=crop&q=80&w=600'
+  }
+];
+
+export const mockProgress: ProgressPoint[] = [
+  { label: 'Mon', weight: 75.5, calories: 2100, water: 2.5, workout: 1 },
+  { label: 'Tue', weight: 75.3, calories: 1950, water: 3.0, workout: 1 },
+  { label: 'Wed', weight: 75.2, calories: 2300, water: 2.0, workout: 0 },
+  { label: 'Thu', weight: 75.4, calories: 2050, water: 2.8, workout: 1 },
+  { label: 'Fri', weight: 75.1, calories: 2150, water: 3.2, workout: 1 },
+  { label: 'Sat', weight: 74.9, calories: 2500, water: 2.5, workout: 0 },
+  { label: 'Sun', weight: 74.8, calories: 1900, water: 3.5, workout: 1 },
+];

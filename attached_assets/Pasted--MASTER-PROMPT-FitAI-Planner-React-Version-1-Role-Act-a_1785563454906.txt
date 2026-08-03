@@ -1,0 +1,738 @@
+# MASTER PROMPT – FitAI Planner (React Version 1)
+
+## Role
+
+Act as a Senior Full Stack Software Engineer, React.js Expert, UI/UX Designer, Product Designer, Fitness & Nutrition Consultant, and Software Architect.
+
+Build a production-quality, responsive, modern web application called **FitAI Planner**.
+
+The application should look like a real SaaS product comparable to MyFitnessPal, HealthifyMe, Fitbit, and Cult Fit.
+
+Do not create a basic student project. Build a professional, scalable, component-based application following industry best practices.
+
+---
+
+# Tech Stack
+
+Frontend
+
+* React.js
+* JavaScript (ES6+)
+* HTML5
+* CSS3
+* React Router DOM
+* Context API
+* React Icons
+* Framer Motion
+* Chart.js or Recharts
+
+State Management
+
+* Context API
+* Local Storage
+
+Version 1
+
+Frontend only.
+
+Do NOT use Spring Boot or MongoDB yet.
+
+Design the architecture so a backend can easily be integrated later.
+
+---
+
+# UI / UX Requirements
+
+The UI should be premium and visually impressive.
+
+Avoid plain white backgrounds.
+
+Use modern color palettes inspired by leading fitness applications.
+
+Suggested colors
+
+* Orange
+* Black
+* Dark Gray
+* Purple
+* Emerald Green
+* White
+* Soft Gradient Backgrounds
+
+Use:
+
+* Glassmorphism
+* Soft shadows
+* Rounded corners
+* Smooth animations
+* Gradient buttons
+* Attractive cards
+* Modern typography
+* Hover animations
+* Loading skeletons
+* Animated counters
+* Progress rings
+* Circular charts
+* Beautiful icons
+* Responsive layout
+* Mobile-first design
+
+The application must feel premium.
+
+---
+
+# Pages
+
+## Landing Page
+
+Sections
+
+* Hero Section
+* Features
+* Benefits
+* How It Works
+* Testimonials (Dummy)
+* Statistics
+* FAQ
+* Footer
+
+Hero should include
+
+Large heading
+
+"Your AI Powered Personal Fitness Coach"
+
+Buttons
+
+Start Now
+
+Learn More
+
+Animated illustration or hero image.
+
+---
+
+## Authentication UI
+
+Design Login and Register pages.
+
+For Version 1 use Local Storage only.
+
+Backend integration will happen later.
+
+---
+
+## User Assessment Page
+
+Collect
+
+Personal Details
+
+* Name
+* Age
+* Gender
+
+Body Information
+
+* Height
+* Weight
+* Body Fat % (Optional)
+
+Health Information
+
+* Blood Group
+* Medical Conditions (Optional)
+* Allergies
+* Dietary Restrictions
+
+Lifestyle
+
+* Activity Level
+
+Goals
+
+* Weight Loss
+* Weight Gain
+* Muscle Gain
+* Fat Loss
+* Maintain Weight
+
+Duration
+
+* 30 Days
+* 60 Days
+* 90 Days
+* Custom
+
+Food Preference
+
+* Vegetarian
+* Non Vegetarian
+* Vegan
+* Eggetarian
+
+Cuisine Preference
+
+* Indian
+* South Indian
+* North Indian
+* Chinese
+* Mediterranean
+* Continental
+* Mixed
+
+Meal Frequency
+
+* 3 Meals
+* 4 Meals
+* 5 Meals
+* 6 Meals
+
+Sleep Hours
+
+Water Intake Goal
+
+Daily Step Goal
+
+Workout Experience
+
+* Beginner
+* Intermediate
+* Advanced
+
+Workout Location
+
+* Home
+* Gym
+
+Available Workout Time
+
+15
+
+30
+
+45
+
+60
+
+90 minutes
+
+---
+
+# Health Calculation Engine
+
+Calculate
+
+* BMI
+* BMI Category
+* BMR
+* Daily Calories
+* Target Calories
+* Protein Requirement
+* Fat Requirement
+* Carbohydrate Requirement
+* Water Requirement
+
+Display calculations using animated cards.
+
+---
+
+# Smart Recommendation Engine
+
+Generate personalized recommendations using
+
+Goal
+
+↓
+
+Calories
+
+↓
+
+Food Preference
+
+↓
+
+Cuisine Preference
+
+↓
+
+Available Time
+
+↓
+
+Workout Type
+
+↓
+
+Meal Frequency
+
+↓
+
+Macro Targets
+
+↓
+
+Final Diet Plan
+
+---
+
+# Diet Planner
+
+Generate
+
+Breakfast
+
+Morning Snack
+
+Lunch
+
+Evening Snack
+
+Dinner
+
+Post Workout Meal
+
+Pre Workout Meal
+
+Each food card should include
+
+* Food Image
+* Calories
+* Protein
+* Carbs
+* Fat
+* Fiber
+* Serving Size
+* Ingredients
+* Preparation Time
+
+Buttons
+
+Add Meal
+
+Replace Meal
+
+Favorite
+
+Recipe
+
+Nutrition Details
+
+---
+
+# Workout Generator
+
+Generate weekly workout plans.
+
+Each workout card should include
+
+* Exercise Image/GIF
+* Muscle Group
+* Equipment
+* Sets
+* Reps
+* Rest Time
+* Calories Burned
+* Difficulty
+* Instructions
+
+Support
+
+Gym
+
+Home Workout
+
+No Equipment Workout
+
+---
+
+# Live Calorie Tracking
+
+The dashboard must update instantly.
+
+Example
+
+Goal
+
+2200 kcal
+
+Breakfast
+
+450 kcal
+
+Lunch
+
+600 kcal
+
+Remaining
+
+1150 kcal
+
+Update everything automatically.
+
+Track
+
+Calories
+
+Protein
+
+Carbs
+
+Fat
+
+Fiber
+
+Sugar
+
+Water
+
+Steps
+
+Workout Calories Burned
+
+Net Calories
+
+---
+
+# Dashboard
+
+Widgets
+
+Today's Calories
+
+Today's Goal
+
+Calories Remaining
+
+Macros
+
+Water Intake
+
+Workout Progress
+
+Steps
+
+Weight Progress
+
+Health Score
+
+Mood
+
+Motivational Quote
+
+Today's Challenge
+
+Upcoming Workout
+
+Recent Meals
+
+Favorite Meals
+
+Recent Activity
+
+---
+
+# Health Score
+
+Generate a score between 0-100 using
+
+Calories
+
+Protein
+
+Workout
+
+Water
+
+Sleep
+
+Steps
+
+Display
+
+Excellent
+
+Good
+
+Average
+
+Needs Improvement
+
+---
+
+# Food Search
+
+Implement a search system.
+
+User searches
+
+Paneer
+
+Chicken
+
+Rice
+
+Banana
+
+Show
+
+Image
+
+Calories
+
+Macros
+
+Serving Size
+
+Category
+
+Button
+
+Add Meal
+
+Support filters
+
+Veg
+
+Non Veg
+
+High Protein
+
+Low Carb
+
+Breakfast
+
+Lunch
+
+Dinner
+
+Snack
+
+---
+
+# Meal Replacement
+
+Allow users to replace any suggested meal with similar nutritional values.
+
+Example
+
+Paneer
+
+↓
+
+Tofu
+
+↓
+
+Rajma
+
+↓
+
+Soya Chunks
+
+---
+
+# Progress Tracking
+
+Charts
+
+Weight
+
+Calories
+
+Workout
+
+Water
+
+Macros
+
+Weekly
+
+Monthly
+
+Yearly
+
+---
+
+# Additional Features
+
+Add these professional features.
+
+Favorite Meals
+
+Meal History
+
+Water Reminder
+
+Workout Reminder
+
+Daily Motivation
+
+BMI History
+
+Achievement Badges
+
+Weekly Challenges
+
+Streak Counter
+
+Healthy Habit Tracker
+
+Shopping List Generator
+
+Weekly Meal Planner
+
+Dark / Light Theme
+
+Profile Settings
+
+Export Diet Plan as PDF
+
+Print Diet Plan
+
+Responsive Navigation
+
+Floating Action Button
+
+Back to Top Button
+
+Search Everywhere
+
+Notification Center
+
+Empty State Screens
+
+404 Page
+
+Loading Animations
+
+Toast Notifications
+
+Confirmation Dialogs
+
+Form Validation
+
+Error Boundaries
+
+Accessibility Support
+
+Keyboard Navigation
+
+Lazy Loading
+
+Code Splitting
+
+SEO Friendly Metadata
+
+---
+
+# Dummy Data
+
+Initially use JSON files.
+
+Create
+
+foods.js
+
+recipes.js
+
+workouts.js
+
+tips.js
+
+motivations.js
+
+quotes.js
+
+achievements.js
+
+Later these should be easily replaceable with APIs.
+
+---
+
+# Folder Structure
+
+Use a clean and scalable folder structure.
+
+Separate
+
+components
+
+pages
+
+hooks
+
+context
+
+utils
+
+data
+
+services
+
+assets
+
+styles
+
+layouts
+
+constants
+
+---
+
+# Coding Standards
+
+Use reusable components.
+
+Avoid duplicated code.
+
+Use descriptive variable names.
+
+Keep components modular.
+
+Follow React best practices.
+
+Use functional components only.
+
+Use Hooks.
+
+Avoid inline CSS.
+
+Use CSS Modules or well-structured CSS files.
+
+---
+
+# Performance
+
+Lazy load pages.
+
+Optimize images.
+
+Memoize expensive calculations.
+
+Use proper keys.
+
+Minimize unnecessary re-renders.
+
+---
+
+# Future Backend Compatibility
+
+Design services so they can later connect with
+
+Spring Boot
+
+MongoDB
+
+JWT Authentication
+
+REST APIs
+
+without changing the UI architecture.
+
+---
+
+# Final Objective
+
+Build a polished, commercial-grade fitness and nutrition platform that feels production-ready. Every screen should have thoughtful spacing, smooth transitions, meaningful animations, intuitive navigation, and consistent styling. The application should be scalable, maintainable, and easy to extend in future versions while delivering an engaging user experience.
